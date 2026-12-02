@@ -15,3 +15,4 @@ An interactive document Q&A web application built with Python, Streamlit, `pypdf
 - PDF Parsing: `pypdf`
 - Environment Management: `python-dotenv`
 
+
